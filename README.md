@@ -1,30 +1,26 @@
-PRAGNA D
+# Pragna D — Personal Portfolio
 
-BTech Student | Aspiring Software Developer
+A simple, responsive, static portfolio website made with HTML, CSS and JavaScript. It is suitable for GitHub Pages.
 
-College: Cambridge Institute of Technology, Bengaluru
-Semester: 3rd Semester
+## Files
+- `index.html` — page content and links
+- `style.css` — colours, typography, layout and responsive styles
+- `script.js` — mobile navigation and scroll reveal effects
 
-Technical Skills
+## Before publishing
+1. Open `index.html`.
+2. Find `your-email@example.com` and replace it with your email address.
+3. Update any text or links you want to change.
 
-- C Programming
-- Python Programming
-- Problem-Solving
+## Preview locally
+Open `index.html` in a browser. No build step or dependencies are required.
 
-GitHub Profile
+## Publish with GitHub Pages
+1. Create or open the GitHub repository where you want the portfolio.
+2. Upload `index.html`, `style.css`, `script.js` and `README.md` to the repository's root.
+3. In the repository, open **Settings → Pages**.
+4. Under **Build and deployment**, choose **Deploy from a branch**.
+5. Select the `main` branch and `/ (root)`, then click **Save**.
+6. After GitHub Pages finishes deploying, your site will be available at the URL shown in the Pages section.
 
-"GitHub Profile" (https://github.com/26pragnagowda-tech)
-
-LinkedIn Profile
-(https://www.linkedin.com/in/pragna-d-80236b376?utm_source=share_via&utm_content=profile&utm_medium=member_android)
-
-Areas of Interest
-
-- Artificial Intelligence
-- Software Development
-
-- Team Collaboration
-
-Career Objective
-
-To explore innovative technologies, improve my programming skills, and collaborate with others to develop creative solutions to real-world problems.
+The site uses Google Fonts when an internet connection is available and falls back to system fonts if not.
